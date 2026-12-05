@@ -41,6 +41,20 @@ pip install pandas
 pip install matplotlib
 ```
 
+### Pandas string dtype behavior
+
+Pandas may infer a dedicated `str` dtype for one-column string data in newer
+versions, even though the value is still text and has not been parsed as a date.
+For example:
+
+```python
+pd.Series(["04-Jan-22"]).dtype       # str in pandas versions that infer string dtype
+pd.Series(["04-Jan-22"], dtype="object").dtype  # object
+```
+
+Use `dtype="object"` when the legacy generic object dtype is required. Use
+`dtype="str"` to request pandas' dedicated string dtype explicitly.
+
 ## Run the Streamlit app
 
 From the repository root, change to the Streamlit folder and run:
