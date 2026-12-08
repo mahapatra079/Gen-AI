@@ -42,6 +42,9 @@ pip install matplotlib
 
 # Install Seaborn
 pip install seaborn
+
+# Install Plotly
+pip install plotly
 ```
 
 ### Pandas string dtype behavior
