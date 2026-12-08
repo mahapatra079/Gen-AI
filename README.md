@@ -39,6 +39,9 @@ pip install pandas
 
 # Install Matplotlib
 pip install matplotlib
+
+# Install Seaborn
+pip install seaborn
 ```
 
 ### Pandas string dtype behavior
